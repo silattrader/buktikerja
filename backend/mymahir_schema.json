@@ -1,0 +1,75 @@
+{
+  "framework": "TalentCorp MyMahir ICT & AI Competency Framework (Malaysia)",
+  "version": "2026.1",
+  "competencies": [
+    {
+      "id": "MM-TECH-AI-01",
+      "tier": "Technology",
+      "name": "AI & LLM System Integration",
+      "description": "Integrating foundation models, RAG pipelines, or ML inference into production applications with structured outputs and error handling.",
+      "code_signals": [
+        "google-genai / openai / langchain / transformers SDK usage",
+        "Prompt templates with schema enforcement (Pydantic/Zod)",
+        "Vector database or embedding retrieval logic",
+        "Fallback or retry handling for API timeouts"
+      ]
+    },
+    {
+      "id": "MM-TECH-BE-02",
+      "tier": "Technology",
+      "name": "API & Backend Architecture",
+      "description": "Designing RESTful or GraphQL APIs with input validation, async execution, and clean separation of concerns.",
+      "code_signals": [
+        "FastAPI / Express / Django route definitions",
+        "Request/response schema validation (Pydantic, Joi, Zod)",
+        "Middleware for CORS, auth, or rate limiting",
+        "Modular router/service directory structure"
+      ]
+    },
+    {
+      "id": "MM-TECH-DATA-03",
+      "tier": "Technology",
+      "name": "Data Engineering & Persistence",
+      "description": "Structuring relational or NoSQL schemas, data cleaning pipelines, and safe query execution.",
+      "code_signals": [
+        "SQLAlchemy / Prisma / Mongoose / Supabase models",
+        "Parameterized queries or ORM usage (preventing SQLi)",
+        "Pandas/Polars data transformation scripts",
+        "Database migration files"
+      ]
+    },
+    {
+      "id": "MM-SPEC-SEC-04",
+      "tier": "Specific",
+      "name": "Secure Coding & Data Governance (PDPA-Aligned)",
+      "description": "Protecting credentials, sanitizing user input, and enforcing data privacy standards.",
+      "code_signals": [
+        "Environment variable usage (.env.example, os.getenv) with zero hardcoded secrets",
+        "Input sanitization and authentication guards (JWT/OAuth)",
+        "Explicit .gitignore excluding keys and local DBs"
+      ]
+    },
+    {
+      "id": "MM-SPEC-OPS-05",
+      "tier": "Specific",
+      "name": "Software Testing & Deployment Readiness",
+      "description": "Verifying code reliability via automated tests and containerizing for reproducible cloud deployment.",
+      "code_signals": [
+        "Pytest / Jest / Vitest unit or integration tests",
+        "Dockerfile or docker-compose.yml",
+        "GitHub Actions CI/CD workflows (.github/workflows)"
+      ]
+    },
+    {
+      "id": "MM-BASIC-DOC-06",
+      "tier": "Basic",
+      "name": "Technical Communication & Collaboration",
+      "description": "Documenting architecture, setup steps, and maintaining clear, iterative Git commit hygiene.",
+      "code_signals": [
+        "Structured README.md with architecture, setup, and screenshots",
+        "Meaningful, atomic Git commit messages (not just 'initial commit' or 'fix')",
+        "Inline docstrings and type annotations"
+      ]
+    }
+  ]
+}
